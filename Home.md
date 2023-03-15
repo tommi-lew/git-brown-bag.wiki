@@ -26,7 +26,9 @@
 
 ## Commands
 
-###`git rebase`
+```
+git rebase
+```
 * `git rebase -i` with squash, fix up
 * Do not rebase beyond existing remote history
 
