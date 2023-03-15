@@ -53,6 +53,14 @@ git commit --allow-empty
 * Use verbs in their base form - “add” vs “adds” vs “added”
 * Provide more detailed description from the 3rd line onwards
 
+Example
+```
+[IOS-9627] Add ability for admin user to set discount prices
+<empty space>
+- This is a additional price field and does not impact the existing "price" field that allows the operations team to set the selling price
+- Note that this does not include customer facing UI
+```
+
 ### Conventional commits
 [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/)
 
