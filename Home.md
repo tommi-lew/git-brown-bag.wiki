@@ -45,6 +45,15 @@ git reflog
 git commit --allow-empty
 ```
 
+## Meaningful messages
+* Assume that the project management tool may change
+* Communicate briefly sufficiently in 1st line
+* Use verbs in their base form - “add” vs “adds” vs “added”
+* Provide more detailed description from the 3rd line onwards
+
+## Conventional commits
+(https://www.conventionalcommits.org/en/v1.0.0/)[https://www.conventionalcommits.org/en/v1.0.0/]
+
 
 
 
