@@ -33,7 +33,17 @@ git rebase
 * Do not rebase beyond existing remote history
 
 
+```
+git cherry-pick
+```
 
+```
+git reflog
+```
+
+```
+git commit --allow-empty
+```
 
 
 
