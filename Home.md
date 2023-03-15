@@ -42,6 +42,11 @@ git reflog
 ```
 
 ```
+git bisect
+```
+[https://www.git-tower.com/learn/git/faq/git-bisect](https://www.git-tower.com/learn/git/faq/git-bisect)
+
+```
 git commit --allow-empty
 ```
 
