@@ -60,7 +60,7 @@ git commit --allow-empty
 
 Example
 ```
-[IOS-9627] Add ability for admin user to set discount prices
+[PROJ-9627] Add ability for admin user to set discount prices
 <empty space>
 - This is a additional price field and does not impact the existing "price" field that allows the operations team to set the selling price
 - Note that this does not include customer facing UI
