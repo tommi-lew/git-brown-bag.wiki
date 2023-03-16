@@ -6,8 +6,8 @@
 ## Git workflow
 * Hybrid of CLI and GUI
 * Alias in CLI for common commands
-  * Lightweight GUI (eg. Gitx, Fork)
-  * Heavyweight GUIs (eg. Github Desktop, SourceTree)
+* Lightweight GUI (eg. Gitx, Fork)
+* Heavyweight GUIs (eg. Github Desktop, SourceTree)
 * Squash multiple commits into 1 commit or multiple smaller ones
 * Rebase frequently
   * Naturally happens when you are working in main branch
